@@ -38,6 +38,7 @@ export class UsersService {
       ...(createUserDto.role === "nurseryOwner" &&{
         nurseryName: createUserDto.nurseryName,
         nurseryLocation: createUserDto.nurseryLocation,
+        phoneNumber: createUserDto.phoneNumber
       })
     });
 
@@ -61,10 +62,11 @@ export class UsersService {
         role:user.role,
         nurseryName:user.nurseryName,
         nurseryLocation: user.nurseryLocation,
+        phoneNumber: user.phoneNumber,
       }
     }
   }
-  
+
   create(createUserDto: CreateUserDto) {
     return 'This action adds a new user';
   }

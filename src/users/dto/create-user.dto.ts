@@ -29,4 +29,9 @@ export class CreateUserDto {
     @IsOptional()
     @IsString()
     nurseryLocation? :string;
+
+    @IsOptional()
+    @IsString()
+    phoneNumber?: string;
+
 }

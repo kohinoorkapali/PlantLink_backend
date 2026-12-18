@@ -29,8 +29,12 @@ export class User {
         }
     })
     nurseryName? : string;
+
     @Prop({ trim:true})
     nurseryLocation? : string;
+
+    @Prop({trim:true})
+    phoneNumber?: string;
 }
 
 export const UserSchema = SchemaFactory.createForClass(User);
